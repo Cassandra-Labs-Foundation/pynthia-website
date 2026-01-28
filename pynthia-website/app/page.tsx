@@ -1,10 +1,21 @@
 import Image from "next/image";
 import Link from "next/link";
 
+{/*
+  TODO:
+  - Reserve Your Spot button for signups
+  - use Defy.coop for some content & organizational inspo
+  - use Mercury design as a look&feel baseline
+  - greenstate.org is a decent mission-focused CU example
+  - cleanenergycu.org: climate-focused mission CU
+  - also selfhelp.org for an economic empowerment mission CU
+*/}
+
 export default function Home() {
   return (
     <div className="flex h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black overflow-hidden">
       <main className="flex h-full w-full max-w-3xl flex-col items-center gap-4 justify-center px-16 py-4 bg-white dark:bg-black sm:items-start">
+        <h1 className="text-4xl font-bold">Technology for achieving your financial dreams.</h1>
         <Link
           href="/banking"
           className="flex w-full flex-1 items-center gap-4 rounded-lg border border-gray-300 p-4 pr-3 text-center transition-colors hover:bg-gray-50 dark:border-gray-700 dark:hover:bg-gray-900 sm:text-left"
@@ -113,6 +124,7 @@ export default function Home() {
             />
           </svg>
         </Link>
+        <p>ADD A PART ABOUT NON-PROFIT PARTNERSHIPS & DO-GOODING</p>
         
       </main>
     </div>
